@@ -1,0 +1,42 @@
+# ── Secrets — NEVER commit these ─────────────────────────────
+.env
+*.pem
+*.key
+*.p12
+*.jks
+.env
+.env.*
+
+# ── Build artifacts ───────────────────────────────────────────
+
+policylens.db
+
+# ── IDEs ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+
+# ── Miscellaneous ─────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+data/
+instance/
+env/
+backend/__pycache__/"
+backend/env/
+# Python cache
+__pycache__/
+*.pyc
+
+# Deleted/temp folder
+backend/Deleted/

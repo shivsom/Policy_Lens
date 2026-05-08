@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>PolicyLens</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="pl-root">
+      <header class="pl-header">
+        <div class="pl-title-block">
+          <div class="pl-badge">PolicyLens</div>
+          <h1 class="pl-heading">AI Privacy Guardian</h1>
+          <p class="pl-subtitle">Instant privacy risk insight for this site.</p>
+        </div>
+        <div id="riskMeter" class="pl-meter pl-meter--unknown">
+          <span class="pl-meter-label">Checking…</span>
+          <span id="scoreValue" class="pl-meter-score">– / 10</span>
+        </div>
+      </header>
+
+      <main class="pl-main">
+        <section class="pl-card" id="domainSection">
+          <div class="pl-card-header">
+            <span class="pl-card-title">Website</span>
+          </div>
+          <p id="domainValue" class="pl-domain">Loading…</p>
+          <p id="lastUpdated" class="pl-meta"></p>
+        </section>
+
+        <section class="pl-grid">
+          <article class="pl-card">
+            <div class="pl-card-header">
+              <span class="pl-card-title">Trackers detected</span>
+            </div>
+            <p id="trackersCount" class="pl-number">–</p>
+            <ul id="trackersList" class="pl-list"></ul>
+          </article>
+
+          <article class="pl-card">
+            <div class="pl-card-header">
+              <span class="pl-card-title">Fingerprinting</span>
+            </div>
+            <p id="fingerprintingStatus" class="pl-chip pl-chip--muted">Checking…</p>
+            <ul id="fingerprintingList" class="pl-list"></ul>
+          </article>
+        </section>
+
+        <section class="pl-card">
+          <div class="pl-card-header">
+            <span class="pl-card-title">How your data is used</span>
+          </div>
+          <div class="pl-two-col">
+            <div>
+              <h2 class="pl-section-label">Data collected</h2>
+              <ul id="dataCollectedList" class="pl-list"></ul>
+            </div>
+            <div>
+              <h2 class="pl-section-label">Shared with</h2>
+              <ul id="dataSharedList" class="pl-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="pl-card">
+          <div class="pl-card-header">
+            <span class="pl-card-title">AI summary</span>
+          </div>
+          <p id="summaryText" class="pl-summary">
+            Waiting for analysis from the PolicyLens backend…
+          </p>
+          <ul id="reasonsList" class="pl-list pl-list--bullets"></ul>
+        </section>
+      </main>
+
+      <footer class="pl-footer">
+        <button id="refreshButton" class="pl-button">Re-run analysis</button>
+      </footer>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
+
